@@ -13,6 +13,24 @@ return {
         position = "right", -- Can be "left", "right", "top", "bottom"
         width = 40,
       },
+
+      default_component_configs = {
+        git_status = {
+          symbols = {
+            added     = "+",
+            modified  = "~",
+            deleted   = "-",
+            renamed   = "→",
+            untracked = "?",
+            ignored   = "!",
+            unstaged  = "~",
+            staged    = "✓",
+            conflict  = "⚠",
+          },
+        },
+      },
+
+
       filesystem = {
         filtered_items = {
           visible = true,

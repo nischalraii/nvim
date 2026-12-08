@@ -50,8 +50,20 @@ require("lazy").setup({
 })
 
 -- Load your dashboard on VimEnter and open it in a new tab for cleaner startup
-vim.api.nvim_create_autocmd("VimEnter", {
-  callback = function()
-    require("custom_dashboard")
-  end
-})
+-- vim.api.nvim_create_autocmd("VimEnter", {
+-- callback = function()
+-- require("custom_dashboard")
+-- end
+-- })
+
+-- Disable arrow keys in Insert mode
+vim.keymap.set("i", "<Up>", "<Nop>")
+vim.keymap.set("i", "<Down>", "<Nop>")
+vim.keymap.set("i", "<Left>", "<Nop>")
+vim.keymap.set("i", "<Right>", "<Nop>")
+
+-- Disable arrow keys in Normal mode
+vim.keymap.set("n", "<Up>", "<Nop>")
+vim.keymap.set("n", "<Down>", "<Nop>")
+vim.keymap.set("n", "<Left>", "<Nop>")
+vim.keymap.set("n", "<Right>", "<Nop>")

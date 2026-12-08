@@ -88,6 +88,12 @@ return {
             lspconfig['intelephense'].setup({
                 on_attach = on_attach,
             })
+
+            -- Python
+            lspconfig['pyright'].setup({
+                capabilities = capabilities,
+                on_attach = on_attach,
+            })
         end
 
     },
